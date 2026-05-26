@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Flash Previewer",
+  "description": "Evaluate Gemini 3.1 Flash and explore the 9-Phase Development Lifecycle of the local Gemini Coding Agent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
